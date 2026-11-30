@@ -23,8 +23,8 @@ Here are some ideas to get you started:
 [Other Activities Here](https://ishiharatma.github.io/activities/)
 
 <!-- zenn start -->
-- [Zenn]Oct 29 - [CodeCommit の PR を Bedrock で AI レビュー、10 週間・986 回運用して分かったコストと限界](https://zenn.dev/issy/articles/aws-codecommit-pr-agent-bedrock-review)
-- [Zenn]Oct 22 - [PHP2Shell の AWS WAF 緩和ルールを CloudFront と ALB の両方で実機検証した](https://zenn.dev/issy/articles/aws-waf-php2shell-mitigation)
+- [Zenn]Nov 30 - [AWS Backup の保持期間設計（法令の保存期間とランサムウェアの潜伏期間から考える）](https://zenn.dev/issy/articles/zenn-backup-retention-design)
+- [Zenn]Nov 30 - [AWS Backup 概要（基本と DR 戦略、PITR）](https://zenn.dev/issy/articles/zenn-backup-overview)
 <!-- zenn end -->
 <!-- qiita start -->
 - [Qiita]Nov 18 - [AWS Emulator に実運用レベルの CDK 構成を流して分かった「使える範囲」と落とし穴](https://qiita.com/issy929/items/141d363b6305be6764a7)
