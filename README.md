@@ -27,8 +27,8 @@ Here are some ideas to get you started:
 - [Zenn]Nov 30 - [AWS Backup 概要（基本と DR 戦略、PITR）](https://zenn.dev/issy/articles/zenn-backup-overview)
 <!-- zenn end -->
 <!-- qiita start -->
+- [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 - [Qiita]Nov 18 - [AWS Emulator に実運用レベルの CDK 構成を流して分かった「使える範囲」と落とし穴](https://qiita.com/issy929/items/141d363b6305be6764a7)
-- [Qiita]Aug 31 - [GitHub Actions × AWS OIDC で急に `Not authorized to perform sts:AssumeRoleWithWebIdentity` になった話(原因は Immutable Subject Claim)](https://qiita.com/issy929/items/bb30ea95d8b7bbf71fd1)
 <!-- qiita end -->
 <!-- devdotto start -->
 - [Dev.to]Oct 29 - [Automating CodeCommit PR Reviews with Amazon Bedrock: 986 Reviews in 10 Weeks, $0.18 Each, and What We Could Not Measure](https://dev.to/aws-builders/automating-codecommit-pr-reviews-with-amazon-bedrock-986-reviews-in-10-weeks-018-each-and-what-28e6)
