@@ -23,8 +23,8 @@ Here are some ideas to get you started:
 [Other Activities Here](https://ishiharatma.github.io/activities/)
 
 <!-- zenn start -->
+- [Zenn]Dec 12 - [AWS CDK で AWS FIS の実験をコード化し、8 つの構成で障害を注入して分かったこと](https://zenn.dev/issy/articles/zenn-cdk-fis-chaos-engineering)
 - [Zenn]Nov 30 - [AWS Backup の保持期間設計（法令の保存期間とランサムウェアの潜伏期間から考える）](https://zenn.dev/issy/articles/zenn-backup-retention-design)
-- [Zenn]Nov 30 - [AWS Backup 概要（基本と DR 戦略、PITR）](https://zenn.dev/issy/articles/zenn-backup-overview)
 <!-- zenn end -->
 <!-- qiita start -->
 - [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
