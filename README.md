@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 - [Qiita]Nov 18 - [AWS Emulator に実運用レベルの CDK 構成を流して分かった「使える範囲」と落とし穴](https://qiita.com/issy929/items/141d363b6305be6764a7)
 <!-- qiita end -->
 <!-- devdotto start -->
-- [Dev.to]Oct 29 - [Automating CodeCommit PR Reviews with Amazon Bedrock: 986 Reviews in 10 Weeks, $0.18 Each, and What We Could Not Measure](https://dev.to/aws-builders/automating-codecommit-pr-reviews-with-amazon-bedrock-986-reviews-in-10-weeks-018-each-and-what-28e6)
-- [Dev.to]Oct 22 - [Testing the AWS WAF Mitigations for PHP2Shell on Both CloudFront and an ALB](https://dev.to/aws-builders/testing-the-aws-waf-mitigations-for-php2shell-on-both-cloudfront-and-an-alb-28ng)
+- [Dev.to]Dec 13 - [AWS CDK 100 Drill Exercises: Index & Progress (#011-#020)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-011-020-4j34)
+- [Dev.to]Dec 13 - [AWS CDK 100 Drill Exercises #020: Hybrid DNS with Route 53 Resolver Inbound/Outbound Endpoints](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-020-hybrid-dns-with-route-53-resolver-inboundoutbound-endpoints-1p2e)
 <!-- devdotto end -->
 
 ## My Resume
