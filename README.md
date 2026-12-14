@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 - [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 <!-- qiita end -->
 <!-- devdotto start -->
+- [Dev.to]Dec 14 - [AWS Well-Architected Framework Now Splits into Cloud Foundations and Cloud Workloads](https://dev.to/aws-builders/aws-well-architected-framework-now-splits-into-cloud-foundations-and-cloud-workloads-43p3)
 - [Dev.to]Dec 13 - [AWS CDK 100 Drill Exercises: Index & Progress (#011-#020)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-011-020-4j34)
-- [Dev.to]Dec 13 - [AWS CDK 100 Drill Exercises #020: Hybrid DNS with Route 53 Resolver Inbound/Outbound Endpoints](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-020-hybrid-dns-with-route-53-resolver-inboundoutbound-endpoints-1p2e)
 <!-- devdotto end -->
 
 ## My Resume
