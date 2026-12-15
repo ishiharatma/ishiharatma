@@ -23,8 +23,8 @@ Here are some ideas to get you started:
 [Other Activities Here](https://ishiharatma.github.io/activities/)
 
 <!-- zenn start -->
-- [Zenn]Dec 12 - [AWS CDK で AWS FIS の実験をコード化し、8 つの構成で障害を注入して分かったこと](https://zenn.dev/issy/articles/zenn-cdk-fis-chaos-engineering)
-- [Zenn]Nov 30 - [AWS Backup の保持期間設計（法令の保存期間とランサムウェアの潜伏期間から考える）](https://zenn.dev/issy/articles/zenn-backup-retention-design)
+- [Zenn]Dec 14 - [【初心者向け】Amazon SageMaker 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-sagemaker-overview)
+- [Zenn]Dec 14 - [【初心者向け】Amazon Redshift 入門！完全ガイド](https://zenn.dev/issy/articles/zenn-redshift-overview)
 <!-- zenn end -->
 <!-- qiita start -->
 - [Qiita]Dec 13 - [AWS Well-Architected Framework が Cloud Foundations と Cloud Workloads に再編されたので、グラレコ風サイトを更新した](https://qiita.com/issy929/items/bc31464835019e16c2ca)
