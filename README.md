@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 - [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 <!-- qiita end -->
 <!-- devdotto start -->
-- [Dev.to]Dec 14 - [AWS Well-Architected Framework Now Splits into Cloud Foundations and Cloud Workloads](https://dev.to/aws-builders/aws-well-architected-framework-now-splits-into-cloud-foundations-and-cloud-workloads-43p3)
-- [Dev.to]Dec 13 - [AWS CDK 100 Drill Exercises: Index & Progress (#011-#020)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-011-020-4j34)
+- [Dev.to]Dec 17 - [AWS CDK 100 Drill Exercises #025: FIS Chaos Engineering on ECS Fargate + Aurora — the SSM Sidecar Nobody Tells You About](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-025-fis-chaos-engineering-on-ecs-fargate-aurora-the-ssm-sidecar-55bb)
+- [Dev.to]Dec 17 - [AWS CDK 100 Drill Exercises #021: Delegating Private Hosted Zones Across VPCs with Route 53 Resolver](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-021-delegating-private-hosted-zones-across-vpcs-with-route-53-resolver-3me5)
 <!-- devdotto end -->
 
 ## My Resume
