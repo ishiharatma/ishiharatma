@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 - [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 <!-- qiita end -->
 <!-- devdotto start -->
-- [Dev.to]Dec 17 - [AWS CDK 100 Drill Exercises #025: FIS Chaos Engineering on ECS Fargate + Aurora — the SSM Sidecar Nobody Tells You About](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-025-fis-chaos-engineering-on-ecs-fargate-aurora-the-ssm-sidecar-55bb)
-- [Dev.to]Dec 17 - [AWS CDK 100 Drill Exercises #021: Delegating Private Hosted Zones Across VPCs with Route 53 Resolver](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-021-delegating-private-hosted-zones-across-vpcs-with-route-53-resolver-3me5)
+- [Dev.to]Dec 25 - [AWS CDK 100 Drill Exercises: Index & Progress (#021-#030)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-021-030-1cae)
+- [Dev.to]Dec 25 - [AWS CDK 100 Drill Exercises #030: FIS Chaos Engineering on Multi-AZ Networking — When ASG's Health Check Can't Tell a Partition From a Termination](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-030-fis-chaos-engineering-on-multi-az-networking-when-asgs-health-7h0)
 <!-- devdotto end -->
 
 ## My Resume
