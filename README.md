@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 - [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 <!-- qiita end -->
 <!-- devdotto start -->
-- [Dev.to]Dec 25 - [AWS CDK 100 Drill Exercises: Index & Progress (#021-#030)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-021-030-1cae)
-- [Dev.to]Dec 25 - [AWS CDK 100 Drill Exercises #030: FIS Chaos Engineering on Multi-AZ Networking — When ASG's Health Check Can't Tell a Partition From a Termination](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-030-fis-chaos-engineering-on-multi-az-networking-when-asgs-health-7h0)
+- [Dev.to]Dec 26 - [AWS CDK 100 Drill Exercises #032: Semantic Search on DynamoDB Native Vector Search — No OpenSearch Needed](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-032-semantic-search-on-dynamodb-native-vector-search-no-opensearch-4gk8)
+- [Dev.to]Dec 26 - [AWS CDK 100 Drill Exercises #035: EventBridge Custom Bus — Prove Which Events Land Where (and Which Land Nowhere)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-035-eventbridge-custom-bus-prove-which-events-land-where-and-which-53b9)
 <!-- devdotto end -->
 
 ## My Resume
