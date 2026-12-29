@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 - [Qiita]Dec 07 - [さくらのクラウド「ネットワークスイート」は従来のスイッチ構成と何が違うのか(Terraform実装付き)](https://qiita.com/issy929/items/2b56fbf466b2402b0ffe)
 <!-- qiita end -->
 <!-- devdotto start -->
-- [Dev.to]Dec 26 - [AWS CDK 100 Drill Exercises #032: Semantic Search on DynamoDB Native Vector Search — No OpenSearch Needed](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-032-semantic-search-on-dynamodb-native-vector-search-no-opensearch-4gk8)
-- [Dev.to]Dec 26 - [AWS CDK 100 Drill Exercises #035: EventBridge Custom Bus — Prove Which Events Land Where (and Which Land Nowhere)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-035-eventbridge-custom-bus-prove-which-events-land-where-and-which-53b9)
+- [Dev.to]Dec 29 - [AWS CDK 100 Drill Exercises: Index & Progress (#031-#040)](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-index-progress-031-040-1ogk)
+- [Dev.to]Dec 29 - [AWS CDK 100 Drill Exercises #038: Deploying CDK Under a Permissions Boundary — What Breaks, and How to Govern IAM Instead](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-038-deploying-cdk-under-a-permissions-boundary-what-breaks-and-how-53a)
 <!-- devdotto end -->
 
 ## My Resume
